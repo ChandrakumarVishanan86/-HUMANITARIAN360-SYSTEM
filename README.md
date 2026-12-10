@@ -267,6 +267,9 @@ See `TESTING.md` for what was and was not verified in the delivered build.
 
 ---
 
+## Author
+CHandrkumar Vishanan ( SLIATE )
+
 <div align="center">
 
 **HUMANITARIAN360** &nbsp;·&nbsp; Built to help organisations serve people better.
